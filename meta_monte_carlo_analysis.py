@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('META_5Y_1MONTH_FROM_PERPLEXITY.csv')
+df = pd.read_csv('META_monthly_5y.csv')
 
 df["date"] = pd.to_datetime(df["date"], utc=True).dt.tz_localize(None)
 df = df.sort_values("date").reset_index(drop=True)
